@@ -5,13 +5,15 @@
 We extend the Solved Conjectures disproof (21 November 2026, equations (1)–(6)) of Brown and Mol's Conjecture 4.2 (On the roots of the subtree polynomial, arXiv:1810.08655v1, §4, p. 14) and answer their closure question (pp. 14–15) in the negative by rooting each tree at a centroid. An open disk about −1.5+1.1i inside the proposed annulus contains no subtree roots. Varying the stars in the counterexample gives diameter-four trees whose roots accumulate throughout |1+z| ≤ 1, including the entire proposed hole.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25420737](https://doi.org/10.5281/zenodo.25420737)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25420736](https://doi.org/10.5281/zenodo.25420736)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [brown-mol-2018-conjecture-4-2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/brown-mol-2018-conjecture-4-2?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A gap in Brown and Mol's subtree annulus and an extension of the Solved Conjectures disproof. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/brown-mol-2018-conjecture-4-2?version=2
+Haobo Ma, Wenlin Zhang (2026). A gap in Brown and Mol's subtree annulus and an extension of the Solved Conjectures disproof. Mathesis, version 2. https://doi.org/10.5281/zenodo.25420737
 
 ## Statement progress
 
