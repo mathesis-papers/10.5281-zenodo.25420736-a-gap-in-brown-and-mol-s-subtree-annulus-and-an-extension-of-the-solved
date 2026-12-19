@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "brown-mol-2018-conjecture-4-2"
+}

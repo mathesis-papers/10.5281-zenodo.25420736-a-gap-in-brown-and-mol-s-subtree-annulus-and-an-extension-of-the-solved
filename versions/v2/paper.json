@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 80251,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "77b345a1ced646d1d6800e4c09d13a9c608c9df21ed36b760bb58eeb5fa79594",
+      "sha256": "77b345a1ced646d1d6800e4c09d13a9c608c9df21ed36b760bb58eeb5fa79594"
+    },
+    "source": {
+      "bytes": 8850,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4fd75d8c35c00dd98ea4b582bf556a988fdf6a053c1bde1e91a58cdd48532d9a",
+      "sha256": "4fd75d8c35c00dd98ea4b582bf556a988fdf6a053c1bde1e91a58cdd48532d9a"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend the Solved Conjectures disproof (21 November 2026, equations (1)–(6)) of Brown and Mol's Conjecture 4.2 (On the roots of the subtree polynomial, arXiv:1810.08655v1, §4, p. 14) and answer their closure question (pp. 14–15) in the negative by rooting each tree at a centroid. An open disk about −1.5+1.1i inside the proposed annulus contains no subtree roots. Varying the stars in the counterexample gives diameter-four trees whose roots accumulate throughout |1+z| ≤ 1, including the entire proposed hole.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "fb34785af2639563c642dfc3918067d33752ff83",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/fb34785af2639563c642dfc3918067d33752ff83/D5/S3/Combinatorics/Graph/SubtreePolynomial/BrownMolConjecture42Refutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 80251,
+      "sha256": "77b345a1ced646d1d6800e4c09d13a9c608c9df21ed36b760bb58eeb5fa79594",
+      "url": "/api/v1/collected-papers/brown-mol-2018-conjecture-4-2/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T15:15:58.608605248Z",
+    "record": "brown-mol-2018-conjecture-4-2",
+    "repository_name": "10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved",
+    "source": {
+      "bytes": 8850,
+      "sha256": "4fd75d8c35c00dd98ea4b582bf556a988fdf6a053c1bde1e91a58cdd48532d9a",
+      "url": "/api/v1/collected-papers/brown-mol-2018-conjecture-4-2/files/source?version=2"
+    },
+    "title": "A gap in Brown and Mol's subtree annulus and an extension of the Solved Conjectures disproof",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T15:15:58.608605248Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "brown-mol-2018-conjecture-4-2"
+  }
+}

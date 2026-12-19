@@ -1,0 +1,304 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A gap in Brown and Mol's subtree annulus and an extension of the Solved Conjectures disproof},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Subtree roots; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A gap in Brown and Mol's subtree annulus and an extension of the Solved Conjectures disproof}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the Solved Conjectures disproof (21 November 2026,
+\cite[eqs.~(1)--(6)]{SC}) of Brown and Mol's Conjecture~4.2
+(\emph{On the roots of the subtree polynomial}, arXiv:1810.08655v1,
+\S4, p.~14) and answer their closure question (pp.~14--15) in the
+negative by rooting each tree at a centroid.
+An open disk about $-1.5+1.1i$ inside the proposed annulus contains
+no subtree roots. Varying the stars in the counterexample
+gives diameter-four trees whose roots accumulate throughout $|1+z|\leq1$,
+including the entire proposed hole.
+\end{abstract}
+
+\section{The annulus and a family of trees}
+For a finite tree $T$, let $\Phi_T(z)=\sum_{j=1}^n s_j(T)z^j$, where
+$n$ is the order of $T$ and $s_j(T)$ counts connected induced subgraphs
+of order $j$. Brown and Mol \cite[p.~14]{BM} conjectured that for $n\geq2$
+every zero $z$ of $\Phi_T$ satisfies
+\begin{equation}\label{ann}
+\tfrac12\leq |z+\tfrac12|\leq \tfrac12+(n-1)^{1/(n-1)}.
+\end{equation}
+Zeng \cite[\S1, first theorem]{Z} proves both inequalities through
+diameter three. The Solved Conjectures counterexamples \cite{SC} have
+diameter four and violate the lower bound. We show that the closure of
+the roots misses part of the proposed annulus and fills its hole.
+The upper bound in \eqref{ann} remains outside these conclusions.
+
+For integers $m\geq2$ and $k\geq1$, form $T_{m,k}$ by joining a new vertex
+$v$ to the centre of each of $m$ disjoint copies of $K_{1,k}$
+(choose either endpoint when $k=1$).
+Every edge is a bridge and all vertices reach $v$, so this is a tree.
+Its order is $1+m(k+1)$ and leaves in different branches are at
+distance four, the diameter. Put
+\[
+ A_k(z)=1+z(1+z)^k,\qquad B_k(z)=k+(1+z)^k.
+\]
+Splitting at $v$ as in \cite[p.~3, (1)--(2)]{BM} gives
+\begin{equation}\label{poly}
+ \Phi_{T_{m,k}}(z)=z\bigl(A_k(z)^m+mB_k(z)\bigr).
+\end{equation}
+A subtree containing $v$ may skip each branch or take its centre and
+any subset of its leaves. The choices are independent. A subtree avoiding
+$v$ lies in one branch, where it contains the centre or consists of a
+single leaf. These alternatives contribute $z(1+z)^k$ and $kz$ per branch.
+
+
+For $k=4$, \cite[eqs.~(1)--(4)]{SC} gives a limit point inside
+$|z+1/2|<1/2$ and a violation for every sufficiently large $m$.
+The supplement by orda-aska \cite{threshold} gives the exact range
+$m\geq41$ for this family.
+
+\newpage
+\section{A gap in the proposed annulus}
+Let $\mathcal Z$ be the union of the zero sets of $\Phi_T$ over all finite
+trees. Brown and Mol ask whether $\overline{\mathcal Z}$ contains the entire
+annulus $1/2\leq |z+1/2|\leq3/2$ \cite[pp.~14--15]{BM}.
+We show that some open disks in this annulus miss $\mathcal Z$ altogether.
+
+\begin{theorem}\label{gap}
+Every compact subset of
+\[
+ U=\{z\in\mathbb C: |1+z|>1,\quad (|z|-1)|1+z|>1\}
+\]
+meets the zero sets of only finitely many trees up to isomorphism.
+\end{theorem}
+\begin{proof}
+Let $K\subset U$ be nonempty and compact. For $z\in K$ put $b=|1+z|$
+and $r=|z|$. By compactness we can fix $q>1$ with
+$q\leq\min\{b,r-1/b\}$ throughout $K$.
+
+Root a tree of order $n$ at a vertex $v$ for which every component
+of $T-v$ has at most $n/2$ vertices. Such a vertex exists. Moving
+towards a larger component of size $s>n/2$ decreases the sum of distances
+to the vertices by $2s-n$, so a minimizer has the desired property.
+
+For each vertex $x$ let $n_x$ count $x$ and its descendants and let
+$R_x$ enumerate subtrees with highest vertex $x$ (closest to $v$),
+weighted by $z$ to their order. Each connected set has a unique highest
+vertex since it contains the path between any two of its vertices.
+With products over the children $y$ of $x$, the branch decomposition gives
+\[
+ \Phi_T=\sum_x R_x,\qquad R_x=z\prod_y F_y,\qquad F_x=1+R_x.
+\]
+We claim $|F_x|\geq b$ and $|F_x|\geq q\prod_y|F_y|$.
+Both hold at a leaf. At an internal vertex the product $P=\prod_y|F_y|$
+is at least $b$ by induction. Thus
+\[
+ |F_x|\geq rP-1\geq(r-1/b)P\geq qP>b.
+\]
+Write $d_x=|F_x|/\prod_y|F_y|\geq q$. Cancelling factors gives
+$|R_x|=r\prod_{u}d_u$, over the strict descendants $u$ of $x$.
+In the ratio $|R_x|/|R_v|$ for $x\ne v$, exactly $n-n_x$ factors
+remain in the denominator. Since $n_x\leq n/2$,
+\[
+ \frac{|\Phi_T-R_v|}{|R_v|}\leq\sum_{x\ne v}q^{-(n-n_x)}
+ \leq(n-1)q^{-n/2}.
+\]
+This is less than one for all sufficiently large $n$, uniformly on $K$.
+There are only finitely many trees of each remaining order.
+\end{proof}
+
+\begin{corollary}\label{no}
+The closure $\overline{\mathcal Z}$ omits a neighbourhood of $(-15+11i)/10$ inside the annulus.
+\end{corollary}
+\begin{proof}
+Take $a=(-15+11i)/10$. Then $|a+1/2|^2=221/100$ and $a\in U$,
+since $|a|>37/20$ and $|1+a|>6/5$.
+Each $\Phi_T$ is monic with integer coefficients, whereas $a$ has
+minimal polynomial $X^2+3X+173/50$ over $\mathbb Q$, so cannot be a
+root by Gauss's lemma. A small closed disk about $a$ inside both $U$ and the annulus meets
+only finitely many roots by Theorem~\ref{gap}. Shrinking it excludes
+them all.
+\end{proof}
+
+\newpage
+\section{A disk of limit points}
+The two steps below are special cases of known analytic results.
+For fixed $k$, Brown and Otto \cite[Theorem~2.1(ii), pp.~386--387]{BO}
+apply locally with bases $A_k,1$ and coefficients $1,mB_k$ where
+$|A_k|=1$ and $B_k\ne0$. The bases are nonzero nearby and their ratio
+is nonconstant. For varying $k$, Sokal \cite[Theorem~4.1, p.~26]{S}
+gives the limiting level set $|1+z|\leq1$ with
+$F_1=z$, $F_2=0$, $G=1+z$. We give a direct proof.
+
+\begin{theorem}\label{disk}
+Every neighbourhood of every point of $|1+z|\leq1$ contains infinitely
+many distinct subtree roots of the trees $T_{m,k}$.
+\end{theorem}
+\begin{proof}
+First fix $k$. We show that roots approach each point $a$ with
+$|A_k(a)|=1$ and $B_k(a)\ne0$. On a small disk about $a$ choose
+a holomorphic logarithm $L$ of $-B_k$. This is possible since
+$-B_k$ maps a sufficiently small disk into a disk avoiding zero.
+Choose an $m$th root of unity $\xi_m$ nearest to $A_k(a)$, so the
+angular error is at most $\pi/m$. The functions
+\[
+ H_m(z)=A_k(z)-\xi_m\exp\bigl((\log m+L(z))/m\bigr)
+\]
+converge uniformly on smaller closed disks to $A_k(z)-A_k(a)$,
+since $L$ is bounded there and $(\log m)/m\to0$.
+The limit is a nonconstant polynomial vanishing at $a$. On any
+sufficiently small circle about $a$ its modulus has a positive minimum.
+For all sufficiently large $m$ the uniform error is smaller than this
+minimum, so Rouch\'e's theorem gives a zero of $H_m$ inside the circle.
+Raising the equality at that zero to the $m$th power gives
+$A_k(z)^m=-mB_k(z)$, as required by \eqref{poly}.
+
+Now let $0<r<1$ and write $z=re^{it}-1$. We show that every open
+arc of this circle meets $|A_k(z)|=1$ for every sufficiently large $k$.
+In the arc choose a closed interval of angles of positive length.
+The number $z$ has negative real part, so we can choose a continuous
+argument $\theta(t)$ in $(\pi/2,3\pi/2)$. Write
+\[
+ A_k(z)=1+\rho(t)e^{i(kt+\theta(t))},\qquad
+ 0<\rho(t)=|z|r^k\leq(1+r)r^k<2.
+\]
+The difference of the endpoint phases exceeds $2\pi$ for large $k$.
+By continuity the phase passes through both an even and an odd
+multiple of $\pi$. At these angles $|A_k|$ equals $1+\rho>1$ and
+$|1-\rho|<1$, respectively. Hence some point $a$ of the arc has
+$|A_k(a)|=1$. There $|B_k(a)|\geq k-r^k>0$.
+
+Every neighbourhood in the theorem contains such an arc, even at
+the centre or boundary, since $0<|1+z|<1$ is dense in the closed disk.
+The first step therefore supplies a root there. Removing any finite
+set of points still leaves room for such an arc and a small disk about
+one of its level points. This proves the asserted infinitude.
+\end{proof}
+
+\begin{corollary}\label{hole}
+Every open disk contained in $|z+1/2|<1/2$ contains infinitely many
+distinct subtree roots of diameter-four trees. No positive constant
+can replace the inner radius in \eqref{ann}.
+\end{corollary}
+\begin{proof}
+Use $|1+z|\leq1/2+|z+1/2|$ and Theorem~\ref{disk}, taking arbitrarily
+small disks about $-1/2$ for the second claim.
+\end{proof}
+
+\newpage
+\section{An explicit tree}
+\begin{proposition}\label{finite}
+For $T_{41,4}$, of order $206$, exactly one subtree root, counted
+with multiplicity, satisfies $|1000z+539-496i|<1$. It lies in
+$|z+1/2|<1/2$.
+\end{proposition}
+\begin{proof}
+Put $F=A_4^{41}+41B_4$, $c=-539+496i$ and $S=1000^{205}$.
+Write $P(h)=S F((c+h)/1000)=\sum_{j=0}^{205}a_jh^j$.
+For $u=x+iy$ with real coordinates put $p(u)=|x|+|y|$ and
+$q(u)=\max(|x|,|y|)$, so $q(u)\leq|u|\leq p(u)$.
+The integer bounds we need are
+\[
+ 1000p(a_0)\leq2537S,\qquad
+ 1000q(a_1)\geq5225S,\qquad
+ 1000\sum_{j=2}^{205}2^jp(a_j)\leq425S.
+\]
+Here is a reproducible calculation. With $f_j=[z^j]F$ denoting the
+coefficient of $z^j$ and out-of-range binomial coefficients zero,
+two binomial expansions give
+\begin{align*}
+ f_j&=\sum_{\ell=0}^{41}\binom{41}{\ell}\binom{4\ell}{j-\ell}
+       +41\binom4j+164\,\mathbf{1}_{j=0},\\
+ a_j&=\sum_{s=j}^{205} f_s\binom{s}{j}1000^{205-s}c^{s-j}.
+\end{align*}
+Substituting these sums for $0\leq j\leq205$ and dividing the three
+left sides by $S$ gives ceilings $2537$ and $425$ for the first and
+third, and floor $5225$ for the second. The accompanying
+\texttt{verify.py} evaluates the sums in integer pairs.
+
+On $|h|=1$ we obtain
+\[
+ |P(h)-a_1h|\leq(2537+425)S/1000<5225S/1000\leq|a_1h|.
+\]
+Rouch\'e's theorem gives one simple zero inside. For $|h|\leq1$,
+$|c+500|^2=39^2+496^2=247537<498^2$ gives
+$|z+1/2|<499/1000$ at $z=(c+h)/1000$.
+This excludes $z=0$, so the extra factor $z$ in \eqref{poly}
+does not change the count.
+\end{proof}
+
+\paragraph{Verification.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/fb34785af2639563c642dfc3918067d33752ff83/D5/S3/Combinatorics/Graph/SubtreePolynomial/BrownMolConjecture42Refutation.lean}{Lean declaration
+\texttt{BrownMol.conjecture42\_false}} proves the negation of
+\eqref{ann} as a universal assertion. Its proof counts the connected
+sets of $T_{41,4}$ and uses the coefficient bounds on the square
+$|\Re h|,|\Im h|\leq1$ to obtain a root violating the inner bound.
+Theorems~1 and~3 and their corollaries are written proofs.
+Proposition~5 combines an integer calculation with a written proof of
+the circular count. Corollary~6 below uses published bounds.
+
+\newpage
+\section{Real roots and the bound about zero}
+Jin, Ma and Wang proved Brown and Mol's Conjecture~4.1
+\cite[p.~13]{BM} in \cite[Theorem~1.3, p.~2]{J1}.
+Their revised theorem \cite[Theorem~1.3, p.~3]{JMW} gives
+\[
+ |z|\leq 1+(n-1)^{1/(n-1)}
+\]
+with equality precisely for an even-order star at the negative real
+boundary point. Thus the star is the unique maximizer for even $n$,
+as conjectured for all orders in \cite[p.~14]{BM}. For odd orders this
+comparison does not identify a maximizer. The same authors restate
+\eqref{ann} as Conjecture~5.1 \cite[p.~16]{JMW}.
+
+\begin{corollary}[Brown and Mol's observation, {\cite[p.~14]{BM}}]
+Let $\mathcal R=\mathcal Z\cap\mathbb R$. For every $t<-2$ only
+finitely many trees up to isomorphism have a root of modulus at least
+$|t|$, and $\overline{\mathcal R}=\mathcal R\cup[-2,-1]$.
+\end{corollary}
+\begin{proof}
+The bound tends to $2$, so only finitely many orders contribute, each
+with finitely many trees. Hence there is no accumulation below $-2$.
+Positive coefficients exclude positive roots, and Brown and Mol
+\cite[Theorems~3.2 and 3.4, pp.~11--12]{BM} exclude $[-1,0)$ and
+give density on $[-2,-1]$. The root $0$ belongs to $\mathcal R$.
+\end{proof}
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{BM} J.~I. Brown and L. Mol, \emph{On the roots of the subtree polynomial},
+\href{https://arxiv.org/pdf/1810.08655v1}{arXiv:1810.08655v1} (2018).
+European J. Combin. \textbf{89} (2020), 103181.
+\href{https://doi.org/10.1016/j.ejc.2020.103181}{doi:10.1016/j.ejc.2020.103181}.
+\bibitem{JMW} X. Jin, T. Ma and Y. Wang, \emph{Proof of a Brown-Mol conjecture on subtree roots},
+\href{https://arxiv.org/pdf/2608.07898v2}{arXiv:2608.07898v2} (2026).
+\bibitem{J1} X. Jin, T. Ma and Y. Wang, \emph{A proof of a conjecture on subtree roots},
+\href{https://arxiv.org/pdf/2608.07898v1}{arXiv:2608.07898v1} (8 August 2026).
+\bibitem{Z} X. Zeng, \href{https://github.com/ArtificialZeng/AI-Has-Taste/blob/65eb1f5a92a3a8b80c9e92187825ac9231f86fb2/reproducible_source_code/BigWIN2/BW2-PR20260913-subtree_annulus/source/manuscript/main.tex}{\emph{The shifted subtree-root annulus for trees of diameter at most three}} (2026).
+\bibitem{SC} Solved Conjectures, \href{https://github.com/1337isnot1337/solved-conjectures/blob/7982d9f30025124dda76e183707ed521d1f372b0/results/brown-mol/PROOF.md}{\emph{Brown--Mol's conjecture}} (21 November 2026).
+\bibitem{threshold} orda-aska, \href{https://github.com/1337isnot1337/solved-conjectures/blob/1f5b73b055153e8521cfcb334b6c4902a8fa26ee/results/brown-mol/THRESHOLD.md}{\emph{The first branch count is 41}}, Solved Conjectures (December 2026).
+\bibitem{BO} J. Brown and P. T. Otto, \emph{A generalization of the Beraha--Kahane--Weiss theorem with graph polynomial applications}, Contrib. Discrete Math. \textbf{20} (2025), 384--395.
+\href{https://doi.org/10.55016/ojs/cdm.v20i2.76682}{doi:10.55016/ojs/cdm.v20i2.76682}.
+\bibitem{S} A. D. Sokal, \emph{Chromatic roots are dense in the whole complex plane},
+\href{https://arxiv.org/pdf/cond-mat/0012369v3}{arXiv:cond-mat/0012369v3} (2003).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

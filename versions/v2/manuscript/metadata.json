@@ -1,0 +1,23 @@
+{
+  "id": "brown-mol-2018-conjecture-4-2",
+  "revision": 2,
+  "problem_ids": [
+    "brown-mol-2018-conjecture-4-2"
+  ],
+  "topic": "The inner bound in Brown and Mol's Conjecture 4.2 on subtree roots",
+  "title": "A gap in Brown and Mol's subtree annulus and an extension of the Solved Conjectures disproof",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend the Solved Conjectures disproof (21 November 2026, equations (1)–(6)) of Brown and Mol's Conjecture 4.2 (On the roots of the subtree polynomial, arXiv:1810.08655v1, §4, p. 14) and answer their closure question (pp. 14–15) in the negative by rooting each tree at a centroid. An open disk about −1.5+1.1i inside the proposed annulus contains no subtree roots. Varying the stars in the counterexample gives diameter-four trees whose roots accumulate throughout |1+z| ≤ 1, including the entire proposed hole.",
+  "summary": "A centroid estimate excludes accumulation where |1+z| > 1 and (|z|−1)|1+z| > 1. Diameter-four trees give density throughout |1+z| ≤ 1. The linked Lean theorem refutes the inner bound via a 206-vertex tree.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/fb34785af2639563c642dfc3918067d33752ff83/D5/S3/Combinatorics/Graph/SubtreePolynomial/BrownMolConjecture42Refutation.lean"
+}
